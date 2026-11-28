@@ -62,12 +62,12 @@ description = "HydroQC documentation"
 # Site-wide announcement banner (see layouts/_partials/banner.html).
 [languages.en.params.banner]
 enable = true
-id = "mfa-email-2026-11-supported"
+id = "mfa-sms-2026-11"
 label = "Important notice"
 dismissLabel = "Dismiss notice"
-message = "**Email verification is now supported** since version 0.9.0 of the integration. The portal session lasts about **24 hours**; after that, reauthenticate with a new email code."
+message = "**Hydro-Québec adds SMS code verification on November 30 at 21:00.** Portal logins may fail until the integration is updated; current sessions keep working. A fix is in progress."
 link = "/docs/troubleshooting/known-issues/"
-linkText = "Learn more"
+linkText = "Follow the situation"
 
 [languages.fr]
 label = "Français"
@@ -81,12 +81,12 @@ description = "Documentation HydroQC"
 # Bannière d'annonce affichée sur tout le site (voir layouts/_partials/banner.html).
 [languages.fr.params.banner]
 enable = true
-id = "mfa-email-2026-11-supported"
+id = "mfa-sms-2026-11"
 label = "Avis important"
 dismissLabel = "Fermer l'avis"
-message = "**La vérification par courriel est maintenant prise en charge** depuis la version 0.9.0 de l'intégration. La session du portail dure environ **24 h**; ensuite, réauthentifiez-vous avec un nouveau code."
+message = "**Hydro-Québec ajoute la vérification par code SMS le 30 novembre à 21 h.** Les connexions au portail peuvent échouer d'ici la mise à jour de l'intégration; les sessions en cours continuent de fonctionner. Une correction est en cours."
 link = "/docs/troubleshooting/known-issues/"
-linkText = "En savoir plus"
+linkText = "Suivre la situation"
 
 [markup]
   [markup.goldmark]
