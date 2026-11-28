@@ -5,8 +5,16 @@ weight: 52
 description: |
   Issues we are aware of and their workarounds.
 date: 2022-09-21T18:41:22.563Z
-lastmod: 2026-11-05T00:00:00.000Z
+lastmod: 2026-11-27T00:00:00.000Z
 ---
+
+## SMS code verification (MFA) from November 30, 2026
+
+On Monday November 30, 2026 at 21:00, Hydro-Québec adds SMS code verification to the customer portal. Two steps are added to the login: a choice of method (e-mail or SMS) for accounts with a phone number on file, and a prompt offering to add one for the others.
+
+**Being fixed.** Current releases do not recognize these steps, so a new login or a reauthentication can fail with *Invalid authentication*. Sessions already established keep working until they expire (about 24 hours). No action is needed on your side, and adding a phone number to the portal profile does not work around it.
+
+Follow the situation in [issue #176](https://github.com/hydroqc/hydroqc-ha/issues/176).
 
 ## Email verification (MFA) and 24-hour sessions
 
