@@ -5,16 +5,8 @@ weight: 52
 description: |
   Problèmes dont nous sommes conscients et leurs solutions de contournement.
 date: 2022-09-21T18:41:22.563Z
-lastmod: 2026-11-27T00:00:00.000Z
+lastmod: 2026-12-08T00:00:00.000Z
 ---
-
-## Vérification par code SMS (MFA) dès le 30 novembre 2026
-
-Le lundi 30 novembre 2026 à 21 h, Hydro-Québec ajoute la vérification par code SMS au portail client. Deux étapes s'ajoutent à la connexion : le choix de la méthode (courriel ou SMS) pour les comptes ayant un numéro de téléphone au dossier, et une fenêtre proposant d'ajouter un numéro pour les autres.
-
-**Correction en cours.** Les versions actuelles ne reconnaissent pas ces étapes : une nouvelle connexion ou une réauthentification peut échouer avec *Authentification invalide*. Les sessions déjà établies continuent de fonctionner jusqu'à leur expiration (environ 24 h). Aucune action n'est requise de votre part, et ajouter un numéro de téléphone au profil du portail ne contourne pas le problème.
-
-Suivez la situation dans l'[issue #176](https://github.com/hydroqc/hydroqc-ha/issues/176).
 
 ## Vérification par courriel (MFA) et sessions de 24 h
 
